@@ -58,6 +58,17 @@
 
 ---
 
+### 🤝 Team and Collaboration Work
+
+| Project | My part | Stack |
+| :--- | :--- | :--- |
+| **DEMI** (private, President University) | Main contributor: 176 commits. Career Coach, AI chat speed, World Campus site | FastAPI, Laravel, React, pgvector |
+| **qqPOS** (private, with Khaing Myel Khant) | Co-built: 87 commits. POS, kitchen display, offline sync, inventory | Bun, Next.js, Elysia, Drizzle, PostgreSQL |
+| **Yantaz** (private, studio site) | Listed as fullstack developer on the studio's portfolio site | Next.js, Bun, Tailwind |
+| [**StudentManagementSystem**](https://github.com/OOVP-Final-Project/StudentManagementSystem) (OOVP final project) | Team project, 4 commits | Java |
+
+---
+
 ### 🌐 Connect with me
 
 <p align="left">
@@ -95,6 +106,19 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
+
+<details open>
+<summary><b>Tech stack by area</b></summary>
+
+| Area | What I use |
+| :--- | :--- |
+| **Mobile** | Flutter, Dart (Riverpod, Firebase, FCM) |
+| **Frontend** | React 19, Next.js (App Router), Inertia.js, TypeScript, Tailwind CSS, Vite, react-three-fiber, GSAP, Framer Motion |
+| **Backend** | Python (FastAPI, Django REST), Laravel (PHP), Bun + Elysia, Node.js, Java |
+| **Data & AI** | PostgreSQL, pgvector, Supabase, Drizzle ORM, SQLite, MySQL; RAG, LangGraph, Ollama and vLLM, XGBoost and scikit-learn, OCR (Tesseract, PaddleOCR), face recognition (MediaPipe, ArcFace), YOLO-Pose |
+| **DevOps & tools** | Docker and Docker Compose, GitHub Actions, Vercel, Chrome extensions (Manifest V3), Playwright, Vitest, pytest, Figma, Git |
+
+</details>
 
 ---
 
