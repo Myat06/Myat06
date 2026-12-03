@@ -77,7 +77,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=myat06&theme=tokyonight" alt="myat06" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=myat06&theme=default&hide_border=true" alt="myat06" />
 </p>
 
 ---
@@ -85,11 +85,7 @@
 ### 🐍 Contribution Graph
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Myat06/Myat06/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Myat06/Myat06/output/snake-light.svg">
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Myat06/Myat06/output/snake-dark.svg">
-  </picture>
+  <img alt="snake animation" src="https://raw.githubusercontent.com/Myat06/Myat06/output/snake-light.svg">
 </p>
 
 ---
