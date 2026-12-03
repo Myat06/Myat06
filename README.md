@@ -41,12 +41,9 @@
 | :--- | :--- | :--- |
 | **DEMI** (private, President University) | AI career coach (SKKNI readiness), AI tutor speed and reliability, World Campus site. Main contributor | FastAPI, pgvector, Laravel, React |
 | **qqPOS** (private, with a teammate) | Multi-tenant POS for Myanmar shops and restaurants, with offline sync and a kitchen display | Bun, Next.js, Elysia, PostgreSQL |
-| **Gold Shop POS / Salon POS** (private) | Point-of-sale systems for a gold shop and a nail salon | FastAPI, Next.js, Supabase |
 | **Attendance AI** (private) | Face-recognition attendance for Google Meet, no face images stored | Chrome extension, FastAPI, pgvector |
 | [**FlashPort**](https://github.com/Myat06/flashport) | AI customs declaration with OCR and risk score | Flutter, FastAPI |
 | [**WasteIQ**](https://github.com/Myat06/WASTEIQ) | Waste volume prediction for Jakarta | Django, React, Flutter |
-| [**DVD Rental AI Dashboard**](https://github.com/Myat06/dvdrental-AI-dashboard) | Analytics with ML forecasting and a local AI chat | Django, React |
-| [**UNFOLD**](https://github.com/Myat06/unfold) | Student-life simulation and board game | Next.js, Supabase |
 
 ---
 
