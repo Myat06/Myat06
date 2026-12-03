@@ -36,6 +36,28 @@
 
 ---
 
+### 🧩 More Projects
+
+**Business systems** (private, built with TypeScript, Bun, Next.js, Elysia, PostgreSQL, Supabase)
+- 🧾 **qqPOS**: multi-tenant point-of-sale SaaS for Myanmar shops, cafés and restaurants, in English and Burmese. Offline sales that sync later, kitchen display, restaurant tables, multi-branch inventory and reports. Built together with a teammate.
+- 🥇 **Gold Shop POS**: sales, buyback, exchange, pawn and workshop for a Myanmar gold shop (FastAPI, PostgreSQL, React).
+- 💅 **Salon POS**: nail and beauty salon POS with technician commission, appointments and multi-branch reports (Next.js, Supabase).
+- 💵 **Money Tracker**: personal and family multi-currency tracker (IDR, MMK, USD, THB, SGD) with integer money and row-level security.
+
+**AI projects**
+- 🎥 **Attendance AI** (private): face-recognition attendance and attention tracking for Google Meet. Chrome extension, FastAPI, MediaPipe, ArcFace and pgvector; stores no face images. Passed a class pilot with 0 mistakes.
+- 🏋️ **Gym Coach AI** (private): local-first coach with plans, calorie tracking and YOLO-Pose form check.
+- 🪪 **Avatar Identity** (private): webcam scan to a stylized avatar with identity-retention scoring.
+- 📦 [**FlashPort**](https://github.com/Myat06/flashport): AI customs declaration automation. OCR, rejection-risk score, Flutter app.
+- ♻️ [**WasteIQ**](https://github.com/Myat06/WASTEIQ): waste volume prediction for DLH DKI Jakarta (AI Open Innovation Challenge 2026).
+- 📊 [**DVD Rental AI Dashboard**](https://github.com/Myat06/dvdrental-AI-dashboard): Django + React analytics with ML forecasting and a local AI chat.
+
+**Web**
+- 🎲 [**UNFOLD**](https://github.com/Myat06/unfold): bilingual student-life simulation site and online board game.
+- 🏫 [**SMS**](https://github.com/Myat06/sms): online English school management system (Django REST + React).
+
+---
+
 ### 🌐 Connect with me
 
 <p align="left">
@@ -65,6 +87,11 @@
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white"/>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
