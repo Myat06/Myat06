@@ -23,6 +23,19 @@
 
 ---
 
+### 🚀 What I'm Building Now
+
+**DEMI: Digital Education & Mentorship Intelligence** (President University, PJJ distance learning). I work on a team with the code owner, and my part is below. The code is private.
+
+- 🧭 **DEMI AI Career Coach**: checks a student's completed courses, activities and resume against Indonesian national competency standards (**SKKNI**, 11 standards, 233 units, 15 roles). It shows a readiness %, the gaps, and the next course to take. The "course to take" is worked out in code, so a finished course is never recommended again. I checked every unit against the official PDFs and fixed 5 text errors.
+- 🤖 **AI chat speed and reliability** (FastAPI, pgvector RAG, local LLMs): semantic course search, answer streaming, a load test up to 50 students at once, and safe fallbacks when the model is slow.
+- 💬 **Chat that respects the student's time**: one task at a time, a step timeline while waiting, typing allowed while an answer is written, and Stop that never sends by mistake.
+- 🌍 **PJJ World Campus site** (Laravel, Inertia, React): the public admission site, with a 3D globe of student countries, program pages and a study path by semester.
+
+**Stack:** Python · FastAPI · LangGraph · pgvector · Laravel · React · TypeScript · PostgreSQL · Docker
+
+---
+
 ### 🌐 Connect with me
 
 <p align="left">
