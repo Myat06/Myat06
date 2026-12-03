@@ -23,49 +23,30 @@
 
 ---
 
-### 🚀 What I'm Building Now
+### 🛠️ Tech Stack
 
-**DEMI: Digital Education & Mentorship Intelligence** (President University, PJJ distance learning). I work on a team with the code owner, and my part is below. The code is private.
-
-- 🧭 **DEMI AI Career Coach**: checks a student's completed courses, activities and resume against Indonesian national competency standards (**SKKNI**, 11 standards, 233 units, 15 roles). It shows a readiness %, the gaps, and the next course to take. The "course to take" is worked out in code, so a finished course is never recommended again. I checked every unit against the official PDFs and fixed 5 text errors.
-- 🤖 **AI chat speed and reliability** (FastAPI, pgvector RAG, local LLMs): semantic course search, answer streaming, a load test up to 50 students at once, and safe fallbacks when the model is slow.
-- 💬 **Chat that respects the student's time**: one task at a time, a step timeline while waiting, typing allowed while an answer is written, and Stop that never sends by mistake.
-- 🌍 **PJJ World Campus site** (Laravel, Inertia, React): the public admission site, with a 3D globe of student countries, program pages and a study path by semester.
-
-**Stack:** Python · FastAPI · LangGraph · pgvector · Laravel · React · TypeScript · PostgreSQL · Docker
-
----
-
-### 🧩 More Projects
-
-**Business systems** (private, built with TypeScript, Bun, Next.js, Elysia, PostgreSQL, Supabase)
-- 🧾 **qqPOS**: multi-tenant point-of-sale SaaS for Myanmar shops, cafés and restaurants, in English and Burmese. Offline sales that sync later, kitchen display, restaurant tables, multi-branch inventory and reports. Built together with a teammate.
-- 🥇 **Gold Shop POS**: sales, buyback, exchange, pawn and workshop for a Myanmar gold shop (FastAPI, PostgreSQL, React).
-- 💅 **Salon POS**: nail and beauty salon POS with technician commission, appointments and multi-branch reports (Next.js, Supabase).
-- 💵 **Money Tracker**: personal and family multi-currency tracker (IDR, MMK, USD, THB, SGD) with integer money and row-level security.
-
-**AI projects**
-- 🎥 **Attendance AI** (private): face-recognition attendance and attention tracking for Google Meet. Chrome extension, FastAPI, MediaPipe, ArcFace and pgvector; stores no face images. Passed a class pilot with 0 mistakes.
-- 🏋️ **Gym Coach AI** (private): local-first coach with plans, calorie tracking and YOLO-Pose form check.
-- 🪪 **Avatar Identity** (private): webcam scan to a stylized avatar with identity-retention scoring.
-- 📦 [**FlashPort**](https://github.com/Myat06/flashport): AI customs declaration automation. OCR, rejection-risk score, Flutter app.
-- ♻️ [**WasteIQ**](https://github.com/Myat06/WASTEIQ): waste volume prediction for DLH DKI Jakarta (AI Open Innovation Challenge 2026).
-- 📊 [**DVD Rental AI Dashboard**](https://github.com/Myat06/dvdrental-AI-dashboard): Django + React analytics with ML forecasting and a local AI chat.
-
-**Web**
-- 🎲 [**UNFOLD**](https://github.com/Myat06/unfold): bilingual student-life simulation site and online board game.
-- 🏫 [**SMS**](https://github.com/Myat06/sms): online English school management system (Django REST + React).
+| Area | Tools |
+| :--- | :--- |
+| **Mobile** | Flutter, Dart, Firebase |
+| **Frontend** | React, Next.js, TypeScript, Tailwind CSS |
+| **Backend** | Python (FastAPI, Django), Laravel, Bun + Elysia, Java |
+| **Data & AI** | PostgreSQL, pgvector, Supabase, RAG, Ollama, OCR, face recognition |
+| **Tools** | Docker, GitHub Actions, Vercel, Figma, Git |
 
 ---
 
-### 🤝 Team and Collaboration Work
+### 🚀 Projects
 
-| Project | My part | Stack |
+| Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **DEMI** (private, President University) | Main contributor: 176 commits. Career Coach, AI chat speed, World Campus site | FastAPI, Laravel, React, pgvector |
-| **qqPOS** (private, with Khaing Myel Khant) | Co-built: 87 commits. POS, kitchen display, offline sync, inventory | Bun, Next.js, Elysia, Drizzle, PostgreSQL |
-| **Yantaz** (private, studio site) | Listed as fullstack developer on the studio's portfolio site | Next.js, Bun, Tailwind |
-| [**StudentManagementSystem**](https://github.com/OOVP-Final-Project/StudentManagementSystem) (OOVP final project) | Team project, 4 commits | Java |
+| **DEMI** (private, President University) | AI career coach (SKKNI readiness), AI tutor speed and reliability, World Campus site. Main contributor | FastAPI, pgvector, Laravel, React |
+| **qqPOS** (private, with a teammate) | Multi-tenant POS for Myanmar shops and restaurants, with offline sync and a kitchen display | Bun, Next.js, Elysia, PostgreSQL |
+| **Gold Shop POS / Salon POS** (private) | Point-of-sale systems for a gold shop and a nail salon | FastAPI, Next.js, Supabase |
+| **Attendance AI** (private) | Face-recognition attendance for Google Meet, no face images stored | Chrome extension, FastAPI, pgvector |
+| [**FlashPort**](https://github.com/Myat06/flashport) | AI customs declaration with OCR and risk score | Flutter, FastAPI |
+| [**WasteIQ**](https://github.com/Myat06/WASTEIQ) | Waste volume prediction for Jakarta | Django, React, Flutter |
+| [**DVD Rental AI Dashboard**](https://github.com/Myat06/dvdrental-AI-dashboard) | Analytics with ML forecasting and a local AI chat | Django, React |
+| [**UNFOLD**](https://github.com/Myat06/unfold) | Student-life simulation and board game | Next.js, Supabase |
 
 ---
 
@@ -78,47 +59,6 @@
 <a href="https://instagram.com/_stewiee_mt" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="https://wa.me/6282125046553" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
-
----
-
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
-
-<details open>
-<summary><b>Tech stack by area</b></summary>
-
-| Area | What I use |
-| :--- | :--- |
-| **Mobile** | Flutter, Dart (Riverpod, Firebase, FCM) |
-| **Frontend** | React 19, Next.js (App Router), Inertia.js, TypeScript, Tailwind CSS, Vite, react-three-fiber, GSAP, Framer Motion |
-| **Backend** | Python (FastAPI, Django REST), Laravel (PHP), Bun + Elysia, Node.js, Java |
-| **Data & AI** | PostgreSQL, pgvector, Supabase, Drizzle ORM, SQLite, MySQL; RAG, LangGraph, Ollama and vLLM, XGBoost and scikit-learn, OCR (Tesseract, PaddleOCR), face recognition (MediaPipe, ArcFace), YOLO-Pose |
-| **DevOps & tools** | Docker and Docker Compose, GitHub Actions, Vercel, Chrome extensions (Manifest V3), Playwright, Vitest, pytest, Figma, Git |
-
-</details>
 
 ---
 
