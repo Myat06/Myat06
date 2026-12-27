@@ -14,11 +14,12 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Information Systems** student at **President University**, Indonesia (Data Science Focus)
-- 🏅 **SEAL Scholarship** Recipient
-- 📱 Passionate **Flutter Mobile Developer** — Dart, Riverpod, Firebase
-- 🤖 Interested in **AI, Machine Learning, NLP & Generative AI**
-- 🌏 Originally from **Myanmar**, currently based in **Indonesia**
+- 🎓 **Information Systems** student at **President University**, Indonesia, focusing on **Data Science**
+- 🏅 **SEAL Scholarship** recipient
+- 📱 I build mobile apps with **Flutter**, Riverpod and Firebase
+- 💻 I build AI-powered web apps with **FastAPI**, **React** and PostgreSQL
+- 🤖 Interested in **Machine Learning, NLP and Generative AI**
+- 🌏 From **Myanmar**, based in **Indonesia**
 - ⚡ Fun fact: **I am funny 😁**
 
 ---
@@ -28,18 +29,6 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,django,laravel,php,java,ts,js,react,nextjs,tailwind,bun,postgres,supabase,firebase,docker,figma,git&theme=light&perline=10" alt="Flutter, Dart, Python, FastAPI, Django, Laravel, PHP, Java, TypeScript, JavaScript, React, Next.js, Tailwind, Bun, PostgreSQL, Supabase, Firebase, Docker, Figma, Git" />
 </p>
-
----
-
-### 🚀 Projects
-
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| **DEMI** (private, President University) | AI career coach (SKKNI readiness), AI tutor speed and reliability, World Campus site. Main contributor | FastAPI, pgvector, Laravel, React |
-| **qqPOS** (private, with a teammate) | Multi-tenant POS for Myanmar shops and restaurants, with offline sync and a kitchen display | Bun, Next.js, Elysia, PostgreSQL |
-| **Attendance AI** (private) | Face-recognition attendance for Google Meet, no face images stored | Chrome extension, FastAPI, pgvector |
-| [**FlashPort**](https://github.com/Myat06/flashport) | AI customs declaration with OCR and risk score | Flutter, FastAPI |
-| [**WasteIQ**](https://github.com/Myat06/WASTEIQ) | Waste volume prediction for Jakarta | Django, React, Flutter |
 
 ---
 
