@@ -14,11 +14,12 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Information Systems** student at **President University**, Indonesia, focusing on **Data Science**
+- 🎓 **Information Systems** student at **President University**, Indonesia
 - 🏅 **SEAL Scholarship** recipient
-- 📱 I build mobile apps with **Flutter**, Riverpod and Firebase
-- 💻 I build AI-powered web apps with **FastAPI**, **React** and PostgreSQL
-- 🤖 Interested in **Machine Learning, NLP and Generative AI**
+- 📊 **Data Science**: data pipelines, analytics dashboards and forecasting
+- 🤖 **Machine Learning**: prediction, risk scoring and churn models
+- 🧠 **Applied AI**: LLM assistants, document OCR and face recognition
+- 📱 I turn them into **web and mobile apps** people can use
 - 🌏 From **Myanmar**, based in **Indonesia**
 - ⚡ Fun fact: **I am funny 😁**
 
