@@ -2,7 +2,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Flutter+Mobile+Developer+%F0%9F%93%B1;Data+Science+%26+ML+Enthusiast+%F0%9F%A4%96;Information+Systems+@+President+University;Building+AI-powered+solutions+%F0%9F%9A%80;Always+learning+new+things+%F0%9F%92%AA" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=AI-Powered+Engineer+%F0%9F%A4%96;I+turn+ideas+into+working+products+%F0%9F%9A%80;Data+Science+%2B+Machine+Learning+%F0%9F%93%8A;Web%2C+mobile+and+AI%2C+end+to+end+%F0%9F%92%A1;Always+learning+new+things+%F0%9F%92%AA" alt="AI-Powered Engineer" />
 
 <br/>
 
@@ -14,12 +14,11 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Information Systems** student at **President University**, Indonesia
-- 🏅 **SEAL Scholarship** recipient
-- 📊 **Data Science**: data pipelines, analytics dashboards and forecasting
-- 🤖 **Machine Learning**: prediction, risk scoring and churn models
-- 🧠 **Applied AI**: LLM assistants, document OCR and face recognition
-- 📱 I turn them into **web and mobile apps** people can use
+- 🤖 **AI-Powered Engineer**: I use AI to design, build and ship products faster
+- 🚀 I take an idea **from zero to a working product**: web, mobile, backend and AI
+- 📊 I turn raw data into **dashboards, forecasts and predictions**
+- 🧠 I build AI that can **chat, read documents and recognize faces**
+- 🎓 **Information Systems** student at **President University**, SEAL Scholarship recipient
 - 🌏 From **Myanmar**, based in **Indonesia**
 - ⚡ Fun fact: **I am funny 😁**
 
